@@ -4,6 +4,7 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
+  - mahmoudsajjadi/pace
   - mahmoudsajjadi/awesome-ai-coding-tools
   - mahmoudsajjadi/awesome-ai-research-tools
   - mahmoudsajjadi/SOLAR

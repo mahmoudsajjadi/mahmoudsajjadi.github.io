@@ -29,6 +29,8 @@ nav_order: 1
 
 Early detection of cognitive decline (Alzheimer's disease, Mild Cognitive Impairment) from wearable and multimodal signals, at Connected Future Labs.
 
+- **BioSync** (*Smart Health*, Elsevier, 2026 — Accepted / In Press; CiteScore: 7.7, Impact Factor: 3.4): Transformer fusion for a multimodal wearable digital biomarker across streaming PPG, EDA, accelerometer, skin temperature, Muse EEG, and IMU signals.
+- **Remote ECG Monitoring via Facial Videos** (*IEEE Sensors Letters*, Early Access, 2026): Feasibility and performance evaluation of contactless remote ECG estimation from facial video.
 - Automated pipelines that ingest, clean, and harmonize streaming PPG, EDA, accelerometer, skin temperature, Muse EEG, and IMU data.
 - Physiological biomarkers (HRV, sympathetic/parasympathetic responses, neural features) that separate MCI from healthy cohorts.
 - AWS S3 and SageMaker pipelines that audit data quality and detect signal anomalies for downstream classification.
@@ -46,7 +48,9 @@ Federated learning, split learning, and decentralized multi-agent learning for h
 
 ## AI for power systems
 
-Federated, multi-agent, and privacy-preserving machine learning for the grid and EV ecosystems, informed by nearly a decade of prior control and power/data center engineering experience.
+Federated, multi-agent, and privacy-preserving machine learning for the grid, renewable-powered data centers, and EV ecosystems, informed by nearly a decade of prior control and power/data center engineering experience.
+
+- **ML for Renewable-Powered Data Centers &amp; AI Workloads** ([**Read Open-Access on MDPI**](https://www.mdpi.com/2071-1050/18/23/12320) | [DOI: 10.3390/su182312320](https://doi.org/10.3390/su182312320) | *MDPI Sustainability*, Vol. 18, No. 23, 12320, Dec. 2026): Sustainability evidence from simulation to field for coordinating renewable energy with AI compute workloads.
 
 - **Sustainable Smart Grid Resilience &amp; MARL** ([**Read Open-Access on MDPI**](https://www.mdpi.com/2071-1050/18/20/10574) | [**Download Official MDPI PDF**](https://www.mdpi.com/2071-1050/18/20/10574/pdf) | [DOI: 10.3390/su182010574](https://doi.org/10.3390/su182010574) | [Interactive Paper Page &amp; Simulator](/papers/sustainable-smart-grid-resilience-marl.html) | *MDPI Sustainability*, Vol. 18, No. 20, 10574, 2026): Decentralized multi-agent reinforcement learning for feeder reconfiguration, fault restoration, and battery dispatch, achieving **+51% PV hosting capacity**, **55.1% isolated load restoration across 496 double-fault pairs**, and **72.7% fewer feasibility evaluations**.
 - Federated XGBoost and MLP classifiers for current, voltage, and frequency faults: **91% accuracy** using 80% of local data.

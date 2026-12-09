@@ -25,7 +25,7 @@ latest_posts:
   enabled: false
 ---
 
-I am an AI Researcher and Machine Learning Engineer (Ph.D., Computer Science and Engineering, University of Nevada, Reno) specializing in **multimodal wearable AI, foundation models, distributed/federated learning, and mathematical optimization**. At Connected Future Labs (in collaboration with UNR), I lead R&amp;D on privacy-preserving, wearable-based digital biomarkers for early detection of Alzheimer's and Mild Cognitive Impairment (MCI) and build clinical decision-support pipelines on AWS SageMaker. I also apply distributed ML and reinforcement learning to smart grids, renewable-powered data centers, and EV ecosystems.
+I am an AI Researcher and Machine Learning Engineer (Ph.D., Computer Science and Engineering, University of Nevada, Reno) specializing in **multimodal wearable AI, foundation models, distributed/federated learning, and mathematical optimization**. At Connected Future Labs (in collaboration with UNR), I lead R&amp;D on privacy-preserving, wearable-based digital biomarkers for early detection of Alzheimer's and Mild Cognitive Impairment (MCI) and build clinical decision-support pipelines on AWS SageMaker. I also apply distributed ML and reinforcement learning to smart grids and renewable-powered data centers.
 
 Before my Ph.D., I spent nearly a decade leading electrical infrastructure and R&amp;D engineering teams (32 engineers, &#36;35M+ in data center builds; CDCS/CDCP/CDCE certified). That systems background enables me to ship models that operate reliably under real sensor noise, privacy (HIPAA), latency, and hardware constraints.
 
@@ -108,7 +108,7 @@ Before my Ph.D., I spent nearly a decade leading electrical infrastructure and R
 
 **Foundation Models &amp; Distributed ML.** Multi-agent LLM evaluation and test-time compute (PACE), parameter-efficient fine-tuning (LoRA and subspace reparameterization — SOLAR) for LLaMA, GPT-2, and ViT, and federated/split learning with convergence guarantees.
 
-**Power Systems &amp; AI Data Centers.** Renewable-powered AI workload optimization, decentralized MARL grid restoration, privacy-preserving PMU event classification, and EV/V2G ecosystems.
+**Power Systems &amp; AI Data Centers.** Renewable-powered AI workload optimization, decentralized MARL grid restoration, and privacy-preserving PMU event classification.
 
 ## Open-source curations
 

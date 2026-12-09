@@ -27,7 +27,7 @@ latest_posts:
 
 I am an AI Researcher and Machine Learning Engineer (Ph.D., Computer Science and Engineering, University of Nevada, Reno) specializing in **multimodal wearable AI, foundation models, distributed/federated learning, and mathematical optimization**. At Connected Future Labs (in collaboration with UNR), I lead R&amp;D on privacy-preserving, wearable-based digital biomarkers for early detection of Alzheimer's and Mild Cognitive Impairment (MCI) and build clinical decision-support pipelines on AWS SageMaker. I also apply distributed ML and reinforcement learning to smart grids and renewable-powered data centers.
 
-Before my Ph.D., I spent nearly a decade leading electrical infrastructure and R&amp;D engineering teams (32 engineers, &#36;35M+ in data center builds; CDCS/CDCP/CDCE certified). That systems background enables me to ship models that operate reliably under real sensor noise, privacy (HIPAA), latency, and hardware constraints.
+Before my Ph.D., I spent nearly a decade leading multidisciplinary electrical infrastructure and R&amp;D engineering teams on large-scale data center builds (CDCS/CDCP/CDCE certified). That systems background enables me to ship models that operate reliably under real sensor noise, privacy (HIPAA), latency, and hardware constraints.
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; margin: 1.25rem 0 1.5rem 0;">
   <div style="background-color: var(--global-card-bg-color, #161b22); border: 1px solid var(--global-divider-color, #30363d); border-radius: 8px; padding: 0.85rem; text-align: center;">
@@ -43,8 +43,8 @@ Before my Ph.D., I spent nearly a decade leading electrical infrastructure and R
     <div style="font-size: 0.78rem; color: var(--global-text-color-light, #8b949e);">Funded R&amp;D Contributor<br/>(NIH A2/SBIR, NSF REU)</div>
   </div>
   <div style="background-color: var(--global-card-bg-color, #161b22); border: 1px solid var(--global-divider-color, #30363d); border-radius: 8px; padding: 0.85rem; text-align: center;">
-    <div style="font-size: 1.35rem; font-weight: 800; color: #a371f7;">&#36;35M+</div>
-    <div style="font-size: 0.78rem; color: var(--global-text-color-light, #8b949e);">Data Center &amp; Systems<br/>Leadership (32 Engineers)</div>
+    <div style="font-size: 1.35rem; font-weight: 800; color: #a371f7;">~10 Yrs</div>
+    <div style="font-size: 0.78rem; color: var(--global-text-color-light, #8b949e);">Data Center &amp; Systems<br/>Engineering Leadership</div>
   </div>
 </div>
 
@@ -95,7 +95,7 @@ Before my Ph.D., I spent nearly a decade leading electrical infrastructure and R
 - **35.1% lower communication and storage** than LoRA (1.54x faster sync) for fine-tuning ViT, LLaMA, and GPT-2 with subspace reparameterization ([**SOLAR**, interactive page &amp; BibTeX](/papers/solar-subspace-latent-adapter-peft.html)).
 - **26% less slower-side compute** in decentralized learning with convex/non-convex convergence analysis ([*IEEE ICDCS*, 2024; 21.9% acceptance rate](/papers/decentralized-multi-agent-learning-icdcs.html)).
 - **88&ndash;90% accuracy** on 3,877 power grid events across 23 PMUs with privacy-preserving federated learning and homomorphic encryption ([*IEEE PESGM*](/papers/pmu-data-federated-learning-event-classification.html)).
-- **22% lower energy consumption** across &#36;35M+ in data center infrastructure builds.
+- **22% lower energy consumption** in large-scale data center infrastructure projects.
 
 ## Service, Grants &amp; Recognition
 

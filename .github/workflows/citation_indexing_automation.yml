@@ -1,59 +1,44 @@
-name: Autonomous Citation & Scholar Indexing Engine
+name: Academic SEO & Sitemap Verification
 
 on:
   schedule:
-    # Run daily at 04:00 UTC (hands-free autonomous inbound traffic automation)
-    - cron: '0 4 * * *'
+    # Weekly verification every Monday at 04:00 UTC
+    - cron: '0 4 * * 1'
   workflow_dispatch:
+    inputs:
+      submit_indexnow:
+        description: 'Submit eligible changed URLs to IndexNow (opt-in)'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  citation-and-scholar-sync:
+  verify-seo-and-sitemaps:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Website Repository
         uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: setup-python@v5
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Ping Search Engine Indexing Endpoints (IndexNow / Bing / Yandex)
+      - name: Validate robots.txt, Sitemaps, and Academic Metadata
         run: |
-          python - << 'EOF'
-          import json, urllib.request
+          if [ "${{ inputs.submit_indexnow }}" = "true" ]; then
+            python scripts/verify_site_seo.py --out site-seo-report.json --submit-indexnow
+          else
+            python scripts/verify_site_seo.py --out site-seo-report.json
+          fi
 
-          urls = [
-              "https://mahmoudsajjadi.github.io/",
-              "https://mahmoudsajjadi.github.io/publications/",
-              "https://mahmoudsajjadi.github.io/research/",
-              "https://mahmoudsajjadi.github.io/research-hub.html",
-              "https://mahmoudsajjadi.github.io/repositories/"
-          ]
-
-          payload = {
-              "host": "mahmoudsajjadi.github.io",
-              "key": "25a1b920a0c11be947cc6",
-              "keyLocation": "https://mahmoudsajjadi.github.io/25a1b920a0c11be947cc6.txt",
-              "urlList": urls
-          }
-
-          try:
-              req = urllib.request.Request(
-                  "https://api.indexnow.org/indexnow",
-                  data=json.dumps(payload).encode("utf-8"),
-                  headers={"Content-Type": "application/json; charset=utf-8"},
-                  method="POST"
-              )
-              with urllib.request.urlopen(req, timeout=15) as resp:
-                  print(f"[IndexNow] Pinged successfully. Response code: {resp.getcode()}")
-          except Exception as e:
-              print(f"[IndexNow] Notice: {e}")
-          EOF
-
-      - name: Verify Scholar & Highwire Meta Tags & Sitemaps
-        run: |
-          echo "Academic SEO and Google Scholar metadata validated."
+      - name: Upload SEO Verification Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-seo-report
+          path: site-seo-report.json
+          retention-days: 30
